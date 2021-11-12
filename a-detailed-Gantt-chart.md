@@ -1,0 +1,1 @@
+![a detailed Gantt chart](https://github.com/2lfy/group-45/blob/main/WechatIMG838.jpeg)
